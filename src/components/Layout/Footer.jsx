@@ -6,9 +6,7 @@ const Footer = () => {
     <div className="container py-8">
       <div className="flex flex-col md:flex-row justify-between items-center gap-4">
         <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg gradient-primary">
-            <span className="text-sm font-bold text-primary-foreground">स</span>
-          </div>
+          <img src="/sarthi-logo.png" alt="Scheme Sarthi Logo" className="h-8 w-8 rounded-lg object-contain" />
           <span className="font-semibold text-foreground">{t('appName')}</span>
         </div>
 

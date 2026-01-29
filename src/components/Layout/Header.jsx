@@ -22,9 +22,7 @@ const Header = () => {
   return (<header className="sticky top-0 z-50 w-full border-b bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/80">
     <div className="container flex h-16 items-center justify-between">
       <Link to="/" className="flex items-center gap-2">
-        <div className="flex h-10 w-10 items-center justify-center rounded-lg gradient-primary">
-          <span className="text-xl font-bold text-primary-foreground">स</span>
-        </div>
+        <img src="/sarthi-logo.png" alt="Scheme Sarthi Logo" className="h-10 w-10 rounded-lg object-contain" />
         <span className="text-xl font-bold text-foreground">{t('appName')}</span>
       </Link>
 
